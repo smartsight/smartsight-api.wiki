@@ -29,8 +29,8 @@ curl -X POST -H 'Content-Type: multipart/form-data' -F 'file=@pizza.jpg' http://
 ```json
 {
   "error": {
-    "code": 405,
-    "message": "No file specified (expect jpg, jpeg)"
+    "code": 415,
+    "message": "Unsupported Media Type (jpg, jpeg)"
   }
 }
 ```
