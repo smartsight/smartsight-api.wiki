@@ -22,13 +22,28 @@ $ curl -X POST http://localhost:3000/v1/classify \
     "type": "success",
     "code": 200
   },
-  "data": "[
-    {\"class\": \"pizza, pizza pie\", \"score\": 0.884148},
-    {\"class\": \"butcher shop, meat market\", \"score\": 0.002444},
-    {\"class\": \"carbonara\", \"score\": 0.00208},
-    {\"class\": \"trifle\", \"score\": 0.002078},
-    {\"class\": \"pomegranate\", \"score\": 0.001326}
-  ]"
+  "data": [
+    {
+      "score": 0.884148,
+      "class": "pizza, pizza pie"
+    },
+    {
+      "score": 0.002444,
+      "class": "butcher shop, meat market"
+    },
+    {
+      "score": 0.00208,
+      "class": "carbonara"
+    },
+    {
+      "score": 0.002078,
+      "class": "trifle"
+    },
+    {
+      "score": 0.001326,
+      "class": "pomegranate"
+    }
+  ]
 }
 ```
 
